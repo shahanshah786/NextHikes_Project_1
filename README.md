@@ -14,7 +14,7 @@ An Excel-based data analytics project to explore bike-sharing demand and underst
 The objective of this project is to analyze bike-sharing rental data and identify useful patterns that can support business decisions.
 
 Key questions explored:
-
+ 
 - How many bikes are rented in total?
 - How do casual and registered users differ?
 - How does rental demand vary by hour and day type? 
