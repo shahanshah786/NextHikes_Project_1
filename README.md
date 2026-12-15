@@ -17,7 +17,7 @@ Key questions explored:
 
 - How many bikes are rented in total?
 - How do casual and registered users differ?
-- How does rental demand vary by hour and day type?
+- How does rental demand vary by hour and day type? 
 - How are weather conditions and temperature related to bike rentals?
 - Can statistical analysis help explain rental demand?
 
