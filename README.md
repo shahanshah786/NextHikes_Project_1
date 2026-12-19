@@ -9,7 +9,7 @@ An Excel-based data analytics project to explore bike-sharing demand and underst
 
 ---
 
-## 📌 Project Objective 
+## 📌 Project Objective  
 
 The objective of this project is to analyze bike-sharing rental data and identify useful patterns that can support business decisions.
 
