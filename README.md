@@ -1,5 +1,5 @@
 
-# 🚲 Bike Sharing Demand Analysis Using Excel
+#  NextHikes_Project_1 : 🚲 Bike Sharing Demand Analysis Using Excel
 
 An Excel-based data analytics project to explore bike-sharing demand and understand how temperature, weather conditions, time of day, and weekdays or weekends relate to rental patterns.
 
